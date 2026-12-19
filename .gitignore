@@ -1,4 +1,5 @@
 !.gitignore
+/.workbuddy
 /make-fnnas/kernel
 /make-fnnas/u-boot
 /fnnas

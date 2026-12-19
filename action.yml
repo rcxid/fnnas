@@ -15,7 +15,7 @@ inputs:
   fnnas_board:
     description: "Select device board."
     required: false
-    default: "all"
+    default: "h68k"
   kernel_repo:
     description: "Select kernel repository."
     required: false
@@ -23,7 +23,7 @@ inputs:
   fnnas_kernel:
     description: "Select kernel version."
     required: false
-    default: "6.1.y_6.12.y"
+    default: "6.18.y"
   auto_kernel:
     description: "Auto use the latest kernel."
     required: false
@@ -56,7 +56,7 @@ inputs:
   dtbs_version:
     description: "Set kernel dtbs version."
     required: false
-    default: "6.12.y"
+    default: "6.18.y"
 
 runs:
   using: "composite"
